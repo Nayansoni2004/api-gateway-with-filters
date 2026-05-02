@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: m9a
+server:
+  port: 9090
