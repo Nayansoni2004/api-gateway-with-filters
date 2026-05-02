@@ -110,6 +110,20 @@ User → API Gateway → Global Filter → Route → Service → Response
 
 ---
 
+## Screenshots
+
+### M10 API Gateway
+
+![M10 API Gateway](./snapshots/m10-api-gateway.png)
+
+---
+
+### Eureka Server Dashboard
+
+![Eureka Server](./snapshots/eureka-server.png)
+
+---
+
 ### Invalid Request
 
 - Missing header → Rejected  
